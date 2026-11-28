@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SteelPulse (Private) Limited | Bulawayo, Zimbabwe</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); padding: 3.5rem 1.5rem; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .badge { display: inline-block; background: rgba(56,189,248,0.15); color: var(--accent); padding: 0.3rem 0.85rem; border-radius: 999px; font-size: 0.85rem; margin-bottom: 1rem; }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; margin-bottom: 0.75rem; }
+    .subtitle { color: #cbd5e1; max-width: 640px; margin: 0 auto 1.75rem; font-size: 1.05rem; }
+    .cta-row { display: flex; gap: 0.85rem; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 0.8rem 1.5rem; border-radius: 0.5rem; text-decoration: none; font-weight: 600; transition: 0.2s; }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-primary:hover { background: var(--accent-dark); color: #fff; }
+    .btn-outline { border: 1px solid rgba(255,255,255,0.25); color: var(--text); }
+    .btn-outline:hover { background: rgba(255,255,255,0.08); }
+    main { max-width: 1000px; margin: 2.5rem auto; padding: 0 1.5rem; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .card { background: var(--card); border: 1px solid rgba(255,255,255,0.08); border-radius: 0.85rem; padding: 1.5rem; }
+    .card h2 { font-size: 1.15rem; margin-bottom: 0.65rem; color: var(--accent); }
+    .card p, .card div { color: #cbd5e1; font-size: 0.95rem; }
+    .rating { color: #fbbf24; font-weight: 700; margin-top: 0.5rem; }
+    footer { text-align: center; padding: 2rem 1rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Accounting • Finance • Bulawayo</div>
+    <h1>SteelPulse (Private) Limited</h1>
+    <p class="subtitle">Trusted local operations serving clients across Bulawayo and surrounding communities in Zimbabwe with reliable, client-focused service.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#contact">Request Consultation</a>
+      <a class="btn btn-outline" href="tel:0788390564">Call 078 839 0564</a>
+    </div>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Location &amp; Reach</h2>
+      <p>50151, Mpopoma, Bulawayo, Zimbabwe</p>
+      <div class="rating">★ 4.8 (16 Google Reviews)</div>
+    </section>
+    <section class="card">
+      <h2>Operating Hours</h2>
+      <div>Monday: 6:00 AM – 7:00 PM<br>Tuesday: 6:00 AM – 7:00 PM<br>Wednesday: 6:00 AM – 7:00 PM<br>Thursday: 6:00 AM – 7:00 PM<br>Friday: 6:00 AM – 7:00 PM<br>Saturday: 6:00 AM – 7:00 PM<br>Sunday: 11:30 AM – 7:00 PM</div>
+    </section>
+    <section class="card" id="contact">
+      <h2>Direct Contact</h2>
+      <p><strong>Phone:</strong> 078 839 0564</p>
+      <p><strong>City:</strong> Bulawayo, Zimbabwe</p>
+      <p>Reach out directly by phone or visit our Bulawayo office for appointments, quotes, and consultations.</p>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 SteelPulse (Private) Limited. All rights reserved.
+  </footer>
+</body>
+</html>
